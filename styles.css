@@ -1683,15 +1683,29 @@ section {
         margin-top: 12px;
     }
 
+    /* The open mobile menu needs its own surface: on the blog pages the header is
+       dark, and the links inherited a dark color and became invisible. */
     .nav-links.active {
         display: flex;
+        background: #ffffff;
+        border-radius: 14px;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+        padding: 6px 18px 14px;
+        margin-bottom: 10px;
     }
 
     .nav-links a {
         font-size: 16px;
-        padding: 12px 0;
+        padding: 13px 0;
         text-align: center;
-        border-bottom: 1px solid var(--gray-100);
+        color: #14213d;
+        font-weight: 600;
+        border-bottom: 1px solid #e8edf5;
+    }
+
+    .nav-links a:last-child {
+        color: #ffffff;
+        font-weight: 700;
     }
 
     .nav-links a:last-child {
@@ -2092,6 +2106,14 @@ section {
 .feature div {
     font-weight: 700 !important;
     color: var(--white) !important;
+}
+
+/* The about block was being left at 40% opacity by a script that never finished,
+   which made the founder photo and bio the faintest thing on the page. Content
+   must never depend on an animation completing. */
+.about-text,
+.about-image {
+    opacity: 1 !important;
 }
 
 /* ===== ADDITIONAL BOLDING FOR LEGIBILITY ===== */

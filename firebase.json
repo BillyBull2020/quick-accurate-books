@@ -10,12 +10,12 @@
       },
       {
         "source": "/local-ai-bookkeeping-dominance",
-        "destination": "/blog.html",
+        "destination": "/blog",
         "type": 301
       },
       {
         "source": "/local-ai-bookkeeping-dominance.html",
-        "destination": "/blog.html",
+        "destination": "/blog",
         "type": 301
       }
     ],
