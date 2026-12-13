@@ -75,7 +75,9 @@ def main() -> int:
         else:
             # 2. no image: drop one in after the hero header, else after the <h1>
             block = IMG_BLOCK.format(rel=rel, alt=hm.escape(title, quote=True))
-            for pat in (r"(?is)(</header>)", r"(?is)(<main[^>]*>)"):
+            # inside <main> first: .svc-body caps the column at 860px, so a figure
+            # parked outside it would stretch full-bleed and break the rhythm.
+            for pat in (r"(?is)(<main[^>]*>)", r"(?is)(</header>)"):
                 m = re.search(pat, s)
                 if m:
                     at = m.end()
