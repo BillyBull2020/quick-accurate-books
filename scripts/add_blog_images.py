@@ -82,6 +82,14 @@ POSTS = {
         "a nonprofit director's desk with grant paperwork and a cash flow chart",
         "A nonprofit director's desk with grant paperwork and a cash flow chart",
         "blog_nonprofits-cashflow", "NONPROFITS", (13, 148, 136)),
+    # 2026-12-11 auto-blog post. Its "image" was a flat teal rectangle with the
+    # words Quick Accurate Books on it — 94% single colour — which is why the
+    # post looked imageless. Overwriting the same filename fixes the post page,
+    # the og:image and the blog index card in one move.
+    "bookkeeping-in-thornton-co-what-local-franchises-owners-should-expect": (
+        "a franchise owner reviewing franchise royalty and payroll paperwork at a back office desk",
+        "A franchise owner reviewing royalty and payroll paperwork at a back office desk",
+        "blog_bookkeeping-in-thornton-co-what-local-fr", "FRANCHISES · THORNTON", (109, 40, 217)),
 }
 
 HEADLINES = {}  # filled from the HTML at runtime
