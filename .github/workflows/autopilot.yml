@@ -1,8 +1,17 @@
 name: Ironclaw Daily SEO & Social Autopilot
 
+# DISABLED 2026-12-12. This job ran daily and generated templated posts that
+# were 90%+ identical to each other (measured: 71 near-duplicate pairs, 30 of 66
+# pages under 400 words, five pages at jaccard 0.93 with each other). That is
+# Google's "scaled content abuse" pattern and it suppresses the whole domain,
+# which is why the six money pages have never surfaced for unbranded queries.
+# Publishing volume is not the bottleneck for a local bookkeeper; reviews and
+# citations are. Re-enable the schedule only with a generator that refuses to
+# retread an existing topic.
+
 on:
-  schedule:
-    - cron: '30 12 * * *'
+  # schedule:
+  #   - cron: '30 12 * * *'
   workflow_dispatch:
 
 jobs:
@@ -31,3 +40,7 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_QAB }}
           projectId: quick-accurate-books
           channelId: live
+
+      - name: Submit URLs to IndexNow
+        continue-on-error: true
+        run: python3 scripts/indexnow_submit.py --all

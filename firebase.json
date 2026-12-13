@@ -4,6 +4,46 @@
     "cleanUrls": true,
     "redirects": [
       {
+        "source": "/unlocking-hidden-profits-thornton-small-business-bookkeeping.html",
+        "destination": "/proactive-bookkeeping-profit-tax-savings-small-business-thornton",
+        "type": 301
+      },
+      {
+        "source": "/unlocking-hidden-profits-thornton-small-business-bookkeeping",
+        "destination": "/proactive-bookkeeping-profit-tax-savings-small-business-thornton",
+        "type": 301
+      },
+      {
+        "source": "/tax-season-stress-free-guide.html",
+        "destination": "/proactive-bookkeeping-profit-tax-savings-small-business-thornton",
+        "type": 301
+      },
+      {
+        "source": "/tax-season-stress-free-guide",
+        "destination": "/proactive-bookkeeping-profit-tax-savings-small-business-thornton",
+        "type": 301
+      },
+      {
+        "source": "/strategic-bookkeeping-small-business-growth-investment-thornton.html",
+        "destination": "/proactive-bookkeeping-profit-tax-savings-small-business-thornton",
+        "type": 301
+      },
+      {
+        "source": "/strategic-bookkeeping-small-business-growth-investment-thornton",
+        "destination": "/proactive-bookkeeping-profit-tax-savings-small-business-thornton",
+        "type": 301
+      },
+      {
+        "source": "/beyond-balance-sheet-hidden-growth-opportunities-proactive-bookkeeping-thornton-co.html",
+        "destination": "/proactive-bookkeeping-profit-tax-savings-small-business-thornton",
+        "type": 301
+      },
+      {
+        "source": "/beyond-balance-sheet-hidden-growth-opportunities-proactive-bookkeeping-thornton-co",
+        "destination": "/proactive-bookkeeping-profit-tax-savings-small-business-thornton",
+        "type": 301
+      },
+      {
         "source": "/blogs",
         "destination": "/blog",
         "type": 301
@@ -17,12 +57,187 @@
         "source": "/local-ai-bookkeeping-dominance.html",
         "destination": "/blog",
         "type": 301
+      },
+      {
+        "source": "/accurate-bookkeeping-pillars",
+        "destination": "/bookkeeping-services-thornton",
+        "type": 301
+      },
+      {
+        "source": "/accurate-bookkeeping-pillars.html",
+        "destination": "/bookkeeping-services-thornton",
+        "type": 301
+      },
+      {
+        "source": "/apex-financial-control-sovereign-bookkeeping-revenue-intelligence",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/apex-financial-control-sovereign-bookkeeping-revenue-intelligence.html",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/clarity-architecture-bookkeeping-success",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/clarity-architecture-bookkeeping-success.html",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/denver-bookkeeping-sovereign-mastery-jpovye",
+        "destination": "/blog",
+        "type": 301
+      },
+      {
+        "source": "/denver-bookkeeping-sovereign-mastery-jpovye.html",
+        "destination": "/blog",
+        "type": 301
+      },
+      {
+        "source": "/invisible-financial-latency-law-firms-20260706-20260706",
+        "destination": "/thornton-law-firm-profit-audit",
+        "type": 301
+      },
+      {
+        "source": "/invisible-financial-latency-law-firms-20260706-20260706.html",
+        "destination": "/thornton-law-firm-profit-audit",
+        "type": 301
+      },
+      {
+        "source": "/multiplier-effect-thornton-bookkeeping-revenue-intelligence",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/multiplier-effect-thornton-bookkeeping-revenue-intelligence.html",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/qab-sovereign-edge-profit-matrix-elite-bookkeeping-thornton-smbs",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/qab-sovereign-edge-profit-matrix-elite-bookkeeping-thornton-smbs.html",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/sovereign-bookkeeping-multiplier-effect-thornton-revenue-intelligence",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/sovereign-bookkeeping-multiplier-effect-thornton-revenue-intelligence.html",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/sovereign-bookkeeping-qab-44-point-profit-protocol-thornton-smbs",
+        "destination": "/44-point-profit-protocol-thornton-bookkeeping",
+        "type": 301
+      },
+      {
+        "source": "/sovereign-bookkeeping-qab-44-point-profit-protocol-thornton-smbs.html",
+        "destination": "/44-point-profit-protocol-thornton-bookkeeping",
+        "type": 301
+      },
+      {
+        "source": "/sovereign-bookkeeping-thornton-small-business-revenue-intelligence",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/sovereign-bookkeeping-thornton-small-business-revenue-intelligence.html",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/sovereign-bookkeeping-unlock-revenue-intelligence",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/sovereign-bookkeeping-unlock-revenue-intelligence.html",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/sovereign-cfo-quick-accurate-books-financial-automation",
+        "destination": "/blog",
+        "type": 301
+      },
+      {
+        "source": "/sovereign-cfo-quick-accurate-books-financial-automation.html",
+        "destination": "/blog",
+        "type": 301
+      },
+      {
+        "source": "/the-invisible-architecture",
+        "destination": "/the-invisible-roi-professional-bookkeeping",
+        "type": 301
+      },
+      {
+        "source": "/the-invisible-architecture.html",
+        "destination": "/the-invisible-roi-professional-bookkeeping",
+        "type": 301
+      },
+      {
+        "source": "/the-multiplier-effect-turning-bookkeeping-into-revenue-intelligence-thornton",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/the-multiplier-effect-turning-bookkeeping-into-revenue-intelligence-thornton.html",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/the-sovereign-bookkeeping-edge-unleashing-unrivaled-profit-thornton-small-businesses",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/the-sovereign-bookkeeping-edge-unleashing-unrivaled-profit-thornton-small-businesses.html",
+        "destination": "/the-multiplier-effect-sovereign-revenue-intelligence",
+        "type": 301
+      },
+      {
+        "source": "/the-sovereign-node-advantage-qabs-blueprint-thorntons-financial-dominion",
+        "destination": "/blog",
+        "type": 301
+      },
+      {
+        "source": "/the-sovereign-node-advantage-qabs-blueprint-thorntons-financial-dominion.html",
+        "destination": "/blog",
+        "type": 301
+      },
+      {
+        "source": "/unlock-elite-performance-44-point-structural-audit-qab-thornton",
+        "destination": "/44-point-profit-protocol-thornton-bookkeeping",
+        "type": 301
+      },
+      {
+        "source": "/unlock-elite-performance-44-point-structural-audit-qab-thornton.html",
+        "destination": "/44-point-profit-protocol-thornton-bookkeeping",
+        "type": 301
       }
     ],
     "ignore": [
       "firebase.json",
       "**/.*",
-      "**/node_modules/**"
+      "**/node_modules/**",
+      "**/scripts/**",
+      "**/logs/**",
+      "_*.py",
+      "*.pre-consolidate",
+      "*.md"
     ]
   }
 }

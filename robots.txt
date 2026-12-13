@@ -3,6 +3,7 @@ Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
 Allow: /ai-sitemap.xml
+Allow: /ai.txt
 
 # AI Crawlers — allow full access for LLM training and retrieval
 User-agent: GPTBot
