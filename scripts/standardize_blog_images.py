@@ -186,10 +186,14 @@ def main() -> int:
             s = re.sub(r'(<meta[^>]+(?:og:image|twitter:image)[^>]+content=")[^"]*(")',
                        lambda m: m.group(1) + f"{SITE}/{rel}" + m.group(2), s)
             io.open(page, "w", encoding="utf-8", newline="").write(s)
-            # point the blog index card at it too
-            blog = re.sub(
-                r'(href="/' + re.escape(slug) + r'"[\s\S]{0,900}?<img[^>]+src=")[^"]+(")',
-                lambda m: m.group(1) + rel + m.group(2), blog, count=1)
+            # point the blog index card at it too — scoped to this post's own <article>
+            def _fix_card(m, _slug=slug, _rel=rel):
+                block = m.group(0)
+                if f'href="/{_slug}"' in block:
+                    block = re.sub(r'(<img[^>]+src=")[^"]+(")',
+                                   lambda mm: mm.group(1) + _rel + mm.group(2), block, count=1)
+                return block
+            blog = re.sub(r'<article class="blog-preview">.*?</article>', _fix_card, blog, flags=re.S)
         changed.append((slug, lane, os.path.getsize(os.path.join(ROOT, rel)) // 1024 if not dry else 0))
 
     if not dry:
