@@ -26,7 +26,7 @@
     <style>
         .blog-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(380px, 100%), 1fr));
             gap: 40px;
             padding: 80px 24px 120px;
             max-width: 1300px;
@@ -129,6 +129,33 @@
             gap: 15px;
             color: var(--dark);
         }
+
+        @media (max-width: 700px) {
+            .blog-grid {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 28px;
+                padding: 40px 16px 70px;
+            }
+
+            .blog-preview-content {
+                padding: 24px;
+            }
+
+            .blog-preview h2 {
+                font-size: 22px;
+            }
+
+            /* the 1200x630 card must never be cropped: its headline sits on the left */
+            .blog-preview-image {
+                height: auto;
+                aspect-ratio: 1200 / 630;
+            }
+
+            .blog-preview-image img {
+                object-fit: contain;
+                display: block;
+            }
+        }
     </style>
 </head>
 
@@ -212,7 +239,7 @@
             </article>
                                 <article class="blog-preview">
                 <div class="blog-preview-image">
-                    <img src="blog_bookkeeping-in-thornton-co-what-local-franchises-owners-sh.png" alt="Why Franchises Owners Who Do Their Own Books Are Losing $14,000+ Per Year">
+                    <img src="blog_why-franchises-owners-who-do-their-own-books-are-losing-14.png" alt="Why Franchises Owners Who Do Their Own Books Are Losing $14,000+ Per Year">
                 </div>
                 <div class="blog-preview-content">
                     <span class="blog-preview-category">Tax Preparation</span>
@@ -227,7 +254,7 @@
             </article>
                                 <article class="blog-preview">
                 <div class="blog-preview-image">
-                    <img src="blog_why-franchises-owners-who-do-their-own-books-are-losing-14.png" alt="Why Auto Shops Businesses in Thornton, CO Need a Bookkeeper (Not Just a CPA)">
+                    <img src="blog_why-auto-shops-businesses-in-thornton-co-need-a-bookkeeper.png" alt="Why Auto Shops Businesses in Thornton, CO Need a Bookkeeper (Not Just a CPA)">
                 </div>
                 <div class="blog-preview-content">
                     <span class="blog-preview-category">Cash Flow</span>
@@ -242,7 +269,7 @@
             </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_why-auto-shops-businesses-in-thornton-co-need-a-bookkeeper.png" alt="Maximize Retail Tax Deductions: What Your CPA Might Miss">
+                <img src="blog_maximize-retail-tax-deductions-20260703-20260703.png" alt="Maximize Retail Tax Deductions: What Your CPA Might Miss">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Tax Strategy</span>
@@ -257,7 +284,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_maximize-retail-tax-deductions-20260703-20260703.png" alt="The Restaurant Owner's Cash Flow Survival Guide">
+                <img src="blog_restaurant-owners-cash-flow-survival-guide-5-numbers-weekl.png" alt="The Restaurant Owner's Cash Flow Survival Guide">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Cash Flow</span>
@@ -272,7 +299,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_restaurant-owners-cash-flow-survival-guide-5-numbers-weekl.png" alt="The Manufacturing Owner's Guide to Not Drowning at Tax Season">
+                <img src="blog_the-manufacturing-owners-guide-to-not-drowning-at-tax-seas.png" alt="The Manufacturing Owner's Guide to Not Drowning at Tax Season">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Tax Strategy</span>
@@ -287,7 +314,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_the-manufacturing-owners-guide-to-not-drowning-at-tax-seas.png" alt="How to Find $22,000 in Hidden Profits in Your Manufacturing Books">
+                <img src="blog_how-to-find-22000-in-hidden-profits-in-your-manufacturing-.png" alt="How to Find $22,000 in Hidden Profits in Your Manufacturing Books">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Financial Strategy</span>
@@ -302,7 +329,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_how-to-find-22000-in-hidden-profits-in-your-manufacturing-.png" alt="Thornton CO Franchises Marketing: The Complete 2026 Guide">
+                <img src="blog_thornton-co-franchises-marketing-the-complete-2026-guide.png" alt="Thornton CO Franchises Marketing: The Complete 2026 Guide">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -317,7 +344,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_thornton-co-franchises-marketing-the-complete-2026-guide.png" alt="Financial Forecasting for Franchises: Plan 12 Months Ahead With Confidence">
+                <img src="blog_financial-forecasting-for-franchises-plan-12-months-ahead-.png" alt="Financial Forecasting for Franchises: Plan 12 Months Ahead With Confidence">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -332,7 +359,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_financial-forecasting-for-franchises-plan-12-months-ahead-.png" alt="Why Franchises Businesses Need Proactive Bookkeeping (Not Reactive)">
+                <img src="blog_why-franchises-businesses-need-proactive-bookkeeping-not-r.png" alt="Why Franchises Businesses Need Proactive Bookkeeping (Not Reactive)">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -347,7 +374,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_why-franchises-businesses-need-proactive-bookkeeping-not-r.png" alt="Rescuing Your Weekends: The Real-World ROI of Professional Bookkeeping">
+                <img src="blog_when-to-outsource-your-bookkeeping.png" alt="Rescuing Your Weekends: The Real-World ROI of Professional Bookkeeping">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -363,7 +390,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_when-to-outsource-your-bookkeeping.png" alt="The Financial Foundation: Building a Scalable Business Structure">
+                <img src="blog_understanding-your-profit-and-loss-statement.png" alt="The Financial Foundation: Building a Scalable Business Structure">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Operational Scaling</span>
@@ -379,7 +406,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_understanding-your-profit-and-loss-statement.png" alt="The Verdict on Profit: Why Thornton Law Firms Struggle with Invisible Financial Latency">
+                <img src="blog_thornton-law-firm-profit-audit.png" alt="The Verdict on Profit: Why Thornton Law Firms Struggle with Invisible Financial Latency">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Financial Intelligence</span>
@@ -394,7 +421,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_thornton-law-firm-profit-audit.png" alt="Thornton Revenue Leak Audit: Stop Losing Profit to Outdated Bookkeeping">
+                <img src="blog_thornton-business-bookkeeping-audit-001.png" alt="Thornton Revenue Leak Audit: Stop Losing Profit to Outdated Bookkeeping">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Financial Audit</span>
@@ -409,7 +436,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_thornton-business-bookkeeping-audit-001.png" alt="The Salons & Spas Scaling Checklist: 7 Systems You Need Before Growing">
+                <img src="blog_salons-spas-scaling-checklist-7-systems.png" alt="The Salons & Spas Scaling Checklist: 7 Systems You Need Before Growing">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Operational Scaling</span>
@@ -424,7 +451,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_salons-spas-scaling-checklist-7-systems.png" alt="The Multiplier Effect: Transforming Bookkeeping into Sovereign Revenue Intelligence">
+                <img src="blog_the-multiplier-effect-sovereign-revenue-intelligence.png" alt="The Multiplier Effect: Transforming Bookkeeping into Sovereign Revenue Intelligence">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Sovereign Bookkeeping</span>
@@ -440,7 +467,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_the-multiplier-effect-sovereign-revenue-intelligence.png" alt="The Invisible ROI: Why Professional Bookkeeping is Your Best Investment">
+                <img src="blog_the-invisible-roi-professional-bookkeeping.png" alt="The Invisible ROI: Why Professional Bookkeeping is Your Best Investment">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Tax Preparation</span>
@@ -455,7 +482,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_the-invisible-roi-professional-bookkeeping.png" alt="5 Reasons Remote Bookkeeping is the Absolute Future | Bookkeeping Insights">
+                <img src="blog_remote-bookkeeping-benefits.png" alt="5 Reasons Remote Bookkeeping is the Absolute Future | Bookkeeping Insights">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -470,7 +497,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_remote-bookkeeping-benefits.png" alt="QuickBooks Online Masterclass: Transitioning to Revenue Intelligence">
+                <img src="blog_quickbooks-online-masterclass-thornton-small-business.png" alt="QuickBooks Online Masterclass: Transitioning to Revenue Intelligence">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">QuickBooks Masterclass</span>
@@ -485,7 +512,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_quickbooks-online-masterclass-thornton-small-business.png" alt="Proactive Bookkeeping for Sustainable Growth: Unlocking Your Small Business's True Potential | Quick Accurate
+                <img src="blog_proactive-bookkeeping-sustainable-growth-small-business.png" alt="Proactive Bookkeeping for Sustainable Growth: Unlocking Your Small Business's True Potential | Quick Accurate
         Books">
             </div>
             <div class="blog-preview-content">
@@ -503,7 +530,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_proactive-bookkeeping-sustainable-growth-small-business.png"http://www.w3.org/2000/svg' width='800' height='400' viewBox='0 0 800 400'%3E%3Crect fill='%230d9488' width='800' height='400'/%3E%3Ctext x='400' y='180' text-anchor='middle' fill='white' font-size='36' font-family='Arial'%3EQuick Accurate Books%3C/text%3E%3Ctext x='400' y='230' text-anchor='middle' fill='rgba(255,255,255,0.7)' font-size='20' font-family='Arial'%3EExpert Bookkeeping Insights%3C/text%3E%3C/svg%3E" alt="Unlock Growth: Proactive Bookkeeping Strategies for Thornton Small Businesses">
+                <img src="blog_proactive-bookkeeping-strategies-thornton-small-businesses.png" alt="Unlock Growth: Proactive Bookkeeping Strategies for Thornton Small Businesses">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Operational Scaling</span>
@@ -519,7 +546,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_proactive-bookkeeping-strategies-thornton-small-businesses.png" alt="Beyond Compliance: How Proactive Bookkeeping Becomes Your Small Business's Secret Profit & Tax Saving Weapon">
+                <img src="blog_proactive-bookkeeping-profit-tax-savings-small-business-th.png" alt="Beyond Compliance: How Proactive Bookkeeping Becomes Your Small Business's Secret Profit & Tax Saving Weapon">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Tax Preparation</span>
@@ -534,7 +561,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_proactive-bookkeeping-profit-tax-savings-small-business-th.png" alt="Audit-Defense 101: How Consistency Protects Every Dollar You Earn">
+                <img src="blog_preparing-your-business-for-an-audit.png" alt="Audit-Defense 101: How Consistency Protects Every Dollar You Earn">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Financial Audit</span>
@@ -550,7 +577,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_preparing-your-business-for-an-audit.png"http://www.w3.org/2000/svg' width='800' height='400' viewBox='0 0 800 400'%3E%3Crect fill='%23059669' width='800' height='400'/%3E%3Ctext x='400' y='180' text-anchor='middle' fill='white' font-size='36' font-family='Arial'%3ELocal SEO%3C/text%3E%3Ctext x='400' y='230' text-anchor='middle' fill='rgba(255,255,255,0.7)' font-size='20' font-family='Arial'%3EThornton CO Marketing%3C/text%3E%3C/svg%3E" alt="Local SEO for Retail Stores: Dominate Thornton, CO Search Results in 2026">
+                <img src="blog_local-seo-for-retail-stores-dominate-thornton-co-search-re.png" alt="Local SEO for Retail Stores: Dominate Thornton, CO Search Results in 2026">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Local SEO / GEO</span>
@@ -565,7 +592,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_local-seo-for-retail-stores-dominate-thornton-co-search-re.png"http://www.w3.org/2000/svg' width='800' height='400' viewBox='0 0 800 400'%3E%3Crect fill='%230d9488' width='800' height='400'/%3E%3Ctext x='400' y='180' text-anchor='middle' fill='white' font-size='36' font-family='Arial'%3EQuick Accurate Books%3C/text%3E%3Ctext x='400' y='230' text-anchor='middle' fill='rgba(255,255,255,0.7)' font-size='20' font-family='Arial'%3EExpert Bookkeeping Insights%3C/text%3E%3C/svg%3E" alt="Why Daily Bookkeeping is the Secret to Small Business Growth | Bookkeeping Insights">
+                <img src="blog_importance-of-daily-bookkeeping-small-business.png" alt="Why Daily Bookkeeping is the Secret to Small Business Growth | Bookkeeping Insights">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Tax Preparation</span>
@@ -580,7 +607,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_importance-of-daily-bookkeeping-small-business.png" alt="How to Make Your Construction Companies Business the #1 Answer in Thornton, CO">
+                <img src="blog_how-to-make-your-construction-companies-business-the-numbe.png" alt="How to Make Your Construction Companies Business the #1 Answer in Thornton, CO">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -595,7 +622,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_how-to-make-your-construction-companies-business-the-numbe.png" alt="Stop Chasing Payments: How to Fix Accounts Receivable | Bookkeeping Insights">
+                <img src="blog_how-to-improve-accounts-receivable.png" alt="Stop Chasing Payments: How to Fix Accounts Receivable | Bookkeeping Insights">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -610,7 +637,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_how-to-improve-accounts-receivable.png"http://www.w3.org/2000/svg' width='800' height='400' viewBox='0 0 800 400'%3E%3Crect fill='%2322c55e' width='800' height='400'/%3E%3Ctext x='400' y='180' text-anchor='middle' fill='white' font-size='36' font-family='Arial'%3EQuickBooks%3C/text%3E%3Ctext x='400' y='230' text-anchor='middle' fill='rgba(255,255,255,0.7)' font-size='20' font-family='Arial'%3ECertified ProAdvisor%3C/text%3E%3C/svg%3E" alt="Why Hiring an Intuit Certified ProAdvisor Matters | Bookkeeping Insights">
+                <img src="blog_how-quickbooks-certification-protects-your-business.png" alt="Why Hiring an Intuit Certified ProAdvisor Matters | Bookkeeping Insights">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -625,7 +652,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_how-quickbooks-certification-protects-your-business.png" alt="How Professional Bookkeeping Saves Non-Profits Owners 15 Hours Per Month">
+                <img src="blog_how-professional-bookkeeping-saves-non-profits-owners-15-h.png" alt="How Professional Bookkeeping Saves Non-Profits Owners 15 Hours Per Month">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -640,7 +667,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_how-professional-bookkeeping-saves-non-profits-owners-15-h.png" alt="The Hidden Costs of DIY Bookkeeping for Founders | Bookkeeping Insights">
+                <img src="blog_hidden-costs-of-diy-bookkeeping.png" alt="The Hidden Costs of DIY Bookkeeping for Founders | Bookkeeping Insights">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">DIY Bookkeeping</span>
@@ -655,7 +682,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_hidden-costs-of-diy-bookkeeping.png" alt="Forecasting for Profit: Proactive Bookkeeping Strategies for Thornton's Entrepreneurs">
+                <img src="blog_forecasting-for-profit-proactive-bookkeeping-strategies-th.png" alt="Forecasting for Profit: Proactive Bookkeeping Strategies for Thornton's Entrepreneurs">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -671,7 +698,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_forecasting-for-profit-proactive-bookkeeping-strategies-th.png" alt="The 7 Deadly Cash Flow Mistakes Killing Thornton Small Businesses (And How to Fix Them Today)">
+                <img src="blog_cash-flow-mastery-7-deadly-mistakes-thornton-small-busines.png" alt="The 7 Deadly Cash Flow Mistakes Killing Thornton Small Businesses (And How to Fix Them Today)">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Cash Flow Strategy</span>
@@ -686,7 +713,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_cash-flow-mastery-7-deadly-mistakes-thornton-small-busines.png"http://www.w3.org/2000/svg' width='800' height='400' viewBox='0 0 800 400'%3E%3Crect fill='%230d9488' width='800' height='400'/%3E%3Ctext x='400' y='180' text-anchor='middle' fill='white' font-size='36' font-family='Arial'%3EQuick Accurate Books%3C/text%3E%3Ctext x='400' y='230' text-anchor='middle' fill='rgba(255,255,255,0.7)' font-size='20' font-family='Arial'%3EExpert Bookkeeping Insights%3C/text%3E%3C/svg%3E" alt="Cash Basis vs. Accrual Accounting: What’s Best for You? | Bookkeeping Insights">
+                <img src="blog_cash-basis-vs-accrual-accounting.png" alt="Cash Basis vs. Accrual Accounting: What’s Best for You? | Bookkeeping Insights">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -701,7 +728,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_cash-basis-vs-accrual-accounting.png"http://www.w3.org/2000/svg' width='800' height='400' viewBox='0 0 800 400'%3E%3Crect fill='%2314b8a6' width='800' height='400'/%3E%3Ctext x='400' y='180' text-anchor='middle' fill='white' font-size='36' font-family='Arial'%3EBusiness Growth%3C/text%3E%3Ctext x='400' y='230' text-anchor='middle' fill='rgba(255,255,255,0.7)' font-size='20' font-family='Arial'%3EOperational Scaling%3C/text%3E%3C/svg%3E" alt="The Bookkeeping 'Red Flags' You Can't Afford to Ignore: Proactive Strategies for Small Business Survival &
+                <img src="blog_bookkeeping-red-flags-small-business-survival-growth.png" alt="The Bookkeeping 'Red Flags' You Can't Afford to Ignore: Proactive Strategies for Small Business Survival &
         Growth">
             </div>
             <div class="blog-preview-content">
@@ -719,7 +746,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_bookkeeping-red-flags-small-business-survival-growth.png" alt="Bookkeeping Mistakes That Cost Non-Profits Businesses $22,000 Annually">
+                <img src="blog_bookkeeping-mistakes-cost-nonprofits-22000-annually.png" alt="Bookkeeping Mistakes That Cost Non-Profits Businesses $22,000 Annually">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Bookkeeping Strategy</span>
@@ -734,7 +761,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_bookkeeping-mistakes-cost-nonprofits-22000-annually.png" alt="Beyond Search: The Elite Founder's Guide to GEO + SEO">
+                <img src="blog_beyond-search-geo-seo-strategy.png" alt="Beyond Search: The Elite Founder's Guide to GEO + SEO">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Local SEO / GEO</span>
@@ -749,7 +776,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_beyond-search-geo-seo-strategy.png" alt="Beyond the Balance Sheet: Leveraging Bookkeeping for Strategic Small Business Growth">
+                <img src="blog_beyond-balance-sheet-strategic-small-business-growth.png" alt="Beyond the Balance Sheet: Leveraging Bookkeeping for Strategic Small Business Growth">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Operational Scaling</span>
@@ -765,7 +792,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_beyond-balance-sheet-strategic-small-business-growth.png" alt="TAX SEASON 01: Beyond the Balance Sheet - Unlocking Hidden Profits">
+                <img src="blog_beyond-balance-sheet-hidden-profits-proactive-bookkeeping-.png" alt="TAX SEASON 01: Beyond the Balance Sheet - Unlocking Hidden Profits">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Tax Preparation</span>
@@ -781,7 +808,7 @@
         </article>
             <article class="blog-preview">
             <div class="blog-preview-image">
-                <img src="blog_beyond-balance-sheet-hidden-profits-proactive-bookkeeping-.png" alt="The 44-Point Profit Protocol: Unlocking Hidden Revenue">
+                <img src="blog_44-point-profit-protocol-thornton-bookkeeping.png" alt="The 44-Point Profit Protocol: Unlocking Hidden Revenue">
             </div>
             <div class="blog-preview-content">
                 <span class="blog-preview-category">Financial Intelligence</span>
