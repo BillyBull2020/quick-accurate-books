@@ -29,6 +29,11 @@ import zlib
 
 from PIL import Image, ImageDraw, ImageFont
 
+try:
+    import qab_card_v2 as _card_v2
+except Exception:  # pragma: no cover
+    _card_v2 = None
+
 ROOT = "C:/Users/billy/quick-accurate-books"
 SITE = "https://quickaccuratebooks.com"
 W, H = 1200, 630
@@ -455,7 +460,10 @@ def main() -> int:
         # round-robin the illustration by index so every style is used evenly
         variant = i % len(VARIANTS)
         if not dry:
-            render(os.path.join(ROOT, rel), title, lane, accent, variant=variant)
+            if _card_v2 is not None:
+                _card_v2.render_card(os.path.join(ROOT, rel), title, lane, accent, variant=variant)
+            else:
+                render(os.path.join(ROOT, rel), title, lane, accent, variant=variant)
             # point the post page at it
             body = re.sub(r"(?is)<(nav|header|footer).*?</\1>", " ", s)
             old = re.search(r'<img[^>]+src="([^"#?]+\.(?:png|jpg|jpeg|gif|webp))"', body)
@@ -474,7 +482,7 @@ def main() -> int:
                                    lambda mm: mm.group(1) + _rel + mm.group(2), block, count=1)
                 return block
             blog = re.sub(r'<article class="blog-preview">.*?</article>', _fix_card, blog, flags=re.S)
-        changed.append((slug, lane, VARIANTS[variant].__name__.replace("draw_", "").replace("_panel", ""),
+        changed.append((slug, lane, (_card_v2.VARIANT_NAMES[variant] if _card_v2 is not None else VARIANTS[variant].__name__.replace("draw_", "").replace("_panel", "")),
                         os.path.getsize(os.path.join(ROOT, rel)) // 1024 if not dry else 0))
 
     if not dry:

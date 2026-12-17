@@ -29,7 +29,7 @@
         .blog-meta .author-info { display: flex; align-items: center; gap: 12px; }
         .blog-meta img { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--accent-green); object-fit: cover; }
         .post-image { max-width: 1200px; margin: -40px auto 0; padding: 0 24px; position: relative; z-index: 2; }
-        .post-image img { width: 100%; border-radius: 24px; box-shadow: 0 40px 100px rgba(0,0,0,0.15); display: block; }
+        .post-image img, .post-image video { width: 100%; border-radius: 24px; box-shadow: 0 40px 100px rgba(0,0,0,0.15); display: block; }
         .blog-layout { display: grid; grid-template-columns: 1fr 340px; gap: 60px; max-width: 1200px; margin: 0 auto; padding: 60px 24px; align-items: flex-start; }
         .article-body { background: var(--white); padding: 60px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03); font-size: 19px; font-weight: 300; }
         .article-body h2, .article-body h3 { font-family: var(--font-display); font-size: 32px; color: var(--dark); margin: 48px 0 24px; padding-bottom: 12px; border-bottom: 2px solid var(--gray-100); }
@@ -93,7 +93,20 @@
     ]
 }
     </script>
-    </head>
+        <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "The Restaurant Owner",
+      "description": "I&#x27;ve watched restaurants with packed dining rooms go under because the owner didn&#x27;t know their food cost percentage until it was too late.",
+      "thumbnailUrl": "https://quickaccuratebooks.com/blog_restaurant-owners-cash-flow-survival-guide-5-numbers-weekl.png",
+      "uploadDate": "2026-12-17",
+      "duration": "PT2.7S",
+      "contentUrl": "https://quickaccuratebooks.com/video/restaurant-owners-cash-flow-survival-guide-5-numbers-weekly.mp4",
+      "url": "https://quickaccuratebooks.com/restaurant-owners-cash-flow-survival-guide-5-numbers-weekly"
+    }
+    </script>
+</head>
 <body>
     <nav class="navbar" style="background: rgba(2, 6, 23, 0.9); backdrop-filter: blur(20px); border-bottom: 2px solid var(--primary-blue);">
         <div class="container">
@@ -110,7 +123,7 @@
         </div>
     </nav>
     <div class="post-image">
-        <img src="blog_restaurant-owners-cash-flow-survival-guide-5-numbers-weekl.png" alt="Restaurant cash flow bookkeeping Thornton Colorado">
+        <video src="video/restaurant-owners-cash-flow-survival-guide-5-numbers-weekly.mp4" poster="blog_restaurant-owners-cash-flow-survival-guide-5-numbers-weekl.png" autoplay loop muted playsinline preload="metadata" width="1280" height="704" aria-label="Restaurant cash flow bookkeeping Thornton Colorado"></video>
     </div>
     <header class='blog-hero'>
         <div class='container'>
