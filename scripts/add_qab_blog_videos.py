@@ -122,11 +122,26 @@ def main() -> int:
         if not sm:
             return block
         slug = sm.group(1)
-        if slug not in have_video or META_VIDEO in block:
+        if slug not in have_video:
             return block
-        return re.sub(r'(<div class="blog-preview-meta">.*?)(</div>)',
-                      lambda mm: mm.group(1) + "\n                        " + META_VIDEO + "\n                    " + mm.group(2),
-                      block, count=1, flags=re.S)
+        if META_VIDEO not in block:
+            block = re.sub(r'(<div class="blog-preview-meta">.*?)(</div>)',
+                           lambda mm: mm.group(1) + "\n                        " + META_VIDEO + "\n                    " + mm.group(2),
+                           block, count=1, flags=re.S)
+        # the card image becomes the same muted looping clip the BioDynamX cards use,
+        # with the branded png kept as the poster
+        im = re.search(r'<div class="blog-preview-image">\s*<img\b[^>]*\bsrc="([^"]+\.png)"[^>]*>', block)
+        if im and f'video/{slug}.mp4' not in block:
+            tag = im.group(0)
+            am = re.search(r'\balt="([^"]*)"', tag)
+            alt = (am.group(1) if am else "").replace('"', "&quot;")
+            vtag = (f'<div class="blog-preview-image">\n                    '
+                    f'<video src="video/{slug}.mp4" poster="{im.group(1)}" autoplay loop muted '
+                    f'playsinline preload="metadata" width="1280" height="704"'
+                    + (f' aria-label="{alt}"' if alt else "")
+                    + '></video>')
+            block = block[:im.start()] + vtag + block[im.end():]
+        return block
 
     blog = re.sub(r'<article class="blog-preview">.*?</article>', add_badge, blog, flags=re.S)
 
