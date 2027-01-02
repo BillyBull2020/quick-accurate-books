@@ -97,7 +97,7 @@ function handleBotResponse(userText) {
     let response = "I'm Tanya's virtual assistant! I can help you with bookkeeping questions or direct you to schedule a consultation. Would you like to book a call?";
     
     if (text.includes('price') || text.includes('cost')) {
-        response = "Our bookkeeping packages are custom-tailored to your business's size and transaction volume. I'd highly recommend booking a free 15-minute consultation to get an exact quote!";
+        response = "Most businesses with 1 to 30 employees pay between $350 and $1,200 a month, one flat fee. Payroll, multiple entities or a cleanup run higher. Send accountant access to your QuickBooks file and Tanya will have the exact number to you in writing within two business days.";
     } else if (text.includes('tax')) {
         response = "We specialize exclusively in daily bookkeeping to give you hyper-accurate, audit-ready financials. This means your CPA will have pristine books to file your taxes stress-free!";
     } else if (text.includes('book') || text.includes('schedule') || text.includes('call') || text.includes('appointment')) {
