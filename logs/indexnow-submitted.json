@@ -146,5 +146,20 @@
    "yandex.com": 200,
    "search.seznam.cz": 200
   }
+ },
+ {
+  "at": "2027-01-01T17:29:46-07:00",
+  "count": 3,
+  "urls": [
+   "https://quickaccuratebooks.com/bookkeeping-pricing",
+   "https://quickaccuratebooks.com/",
+   "https://quickaccuratebooks.com/bookkeeping-services-thornton"
+  ],
+  "endpoints": {
+   "api.indexnow.org": 200,
+   "www.bing.com": 200,
+   "yandex.com": 202,
+   "search.seznam.cz": 200
+  }
  }
 ]
